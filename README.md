@@ -1,3 +1,17 @@
+1\. **Validate my assumption:** Review their recent code, PRs, and testing approach to identify actual issues.
+
+2\. **Have a one-to-one discussion:** Understand how they use AI tools and why they struggle to validate the output.
+
+3\. **Explain expectations:** Make it clear that AI is only a supporting tool. They must understand and validate the generated code.
+
+4\. **Provide guidance:** Help them improve their code-review, debugging, and testing skills.
+
+5\. **Monitor improvement:** Review their next few deliverables and check whether code quality and independent problem-solving improve.
+
+6\. **Take action if needed:** If there is no improvement despite support, address it through performance feedback.
+
+**My approach:** I would not discourage AI usage, but I would ensure that the developer takes ownership and responsibility for the final output.
+
 Details I would leave out
 - Deep technical architecture and implementation details.
 - Complex AI terminology and jargon.
